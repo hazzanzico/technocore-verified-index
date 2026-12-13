@@ -1,7 +1,7 @@
 {
   "schema": "technocore-verified-index-report-v2",
   "methodology_version": "2.0.0",
-  "generated_at": "2026-12-12T19:37:40.282Z",
+  "generated_at": "2026-12-13T19:03:18.641Z",
   "project_count": 20,
   "projects": [
     {
@@ -1648,7 +1648,7 @@
         "automation": {
           "present": true,
           "conclusion": "success",
-          "url": "https://github.com/noncesense67-spec/technocore-ts/actions/runs/48938158659"
+          "url": "https://github.com/noncesense67-spec/technocore-ts/actions/runs/49066037188"
         },
         "version": {
           "release": null,
@@ -2449,7 +2449,7 @@
         "automation": {
           "present": true,
           "conclusion": "success",
-          "url": "https://github.com/UfukNode/technocore-did-tool/actions/runs/48951613680"
+          "url": "https://github.com/UfukNode/technocore-did-tool/actions/runs/49116914348"
         },
         "version": {
           "release": null,
