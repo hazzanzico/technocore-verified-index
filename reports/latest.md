@@ -1,6 +1,6 @@
 # Technocore Verified Index — detailed report
 
-Generated 2026-12-24T11:27:33.717Z using methodology 2.0.0.
+Generated 2026-12-25T11:30:15.486Z using methodology 2.0.0.
 These results describe observable evidence coverage, not project quality,
 security, protocol correctness, endorsement, or a ranking. See
 [METHODOLOGY.md](../METHODOLOGY.md) for exact boundaries.
@@ -121,13 +121,13 @@ HTTP conformance laboratory with synthetic and explicitly opt-in deployed test p
 | [Technocore evidence path](https://github.com/bdunn77/technocore-http-conformance/blob/main/tests/test_lab.py) | present | 10% |
 | [Recent activity](https://github.com/bdunn77/technocore-http-conformance/commits/main) | present | 10% |
 
-## [bunnyyxtan/technocore-archive](https://github.com/bunnyyxtan/technocore-archive) — Strong (70%)
+## [bunnyyxtan/technocore-archive](https://github.com/bunnyyxtan/technocore-archive) — Partial (60%)
 
 Tamper-evident scheduled room snapshots with a public archive and DID-oriented views.
 
 - Category: Monitoring
 - Platforms: github-actions
-- Evidence present: 7/10
+- Evidence present: 6/10
 - Evidence evaluated: 10/10
 - License: MIT
 - Default branch: main
@@ -140,7 +140,7 @@ Tamper-evident scheduled room snapshots with a public archive and DID-oriented v
 | Observable signal | State | Coverage share |
 |---|---|---:|
 | [Repository accessible](https://github.com/bunnyyxtan/technocore-archive) | present | 10% |
-| [Repository active](https://github.com/bunnyyxtan/technocore-archive) | present | 10% |
+| [Repository active](https://github.com/bunnyyxtan/technocore-archive) | missing | 0% |
 | [Recognized license](https://github.com/bunnyyxtan/technocore-archive/blob/main/LICENSE) | present | 10% |
 | [Root README](https://github.com/bunnyyxtan/technocore-archive/blob/main/README.md) | present | 10% |
 | Test evidence | missing | 0% |
@@ -307,7 +307,7 @@ TypeScript SDK and MCP server with signed protocol handling, nonce management, a
 - License: Apache-2.0
 - Default branch: main
 - Last push: 2026-12-01T01:52:57Z
-- Latest completed automation: [success](https://github.com/noncesense67-spec/technocore-ts/actions/runs/51522106434)
+- Latest completed automation: [success](https://github.com/noncesense67-spec/technocore-ts/actions/runs/51735042318)
 - Latest release: not observed
 - Latest tag: not observed
 - Observation warnings: none
@@ -319,7 +319,7 @@ TypeScript SDK and MCP server with signed protocol handling, nonce management, a
 | [Recognized license](https://github.com/noncesense67-spec/technocore-ts/blob/main/LICENSE) | present | 10% |
 | [Root README](https://github.com/noncesense67-spec/technocore-ts/blob/main/README.md) | present | 10% |
 | [Test evidence](https://github.com/noncesense67-spec/technocore-ts/blob/main/src/agent/autopilot.test.ts) | present | 10% |
-| [Latest automation passed](https://github.com/noncesense67-spec/technocore-ts/actions/runs/51522106434) | present | 10% |
+| [Latest automation passed](https://github.com/noncesense67-spec/technocore-ts/actions/runs/51735042318) | present | 10% |
 | Security policy | missing | 0% |
 | Version marker | missing | 0% |
 | [Technocore evidence path](https://github.com/noncesense67-spec/technocore-ts/blob/main/src/protocol/protocol.test.ts) | present | 10% |
@@ -451,8 +451,8 @@ Browser interface for creating a local DID, preparing signed Technocore records,
 - Evidence evaluated: 10/10
 - License: MIT
 - Default branch: main
-- Last push: 2026-12-24T09:24:26Z
-- Latest completed automation: [success](https://github.com/UfukNode/technocore-did-tool/actions/runs/51554745235)
+- Last push: 2026-12-24T16:43:59Z
+- Latest completed automation: [success](https://github.com/UfukNode/technocore-did-tool/actions/runs/51755663642)
 - Latest release: not observed
 - Latest tag: not observed
 - Observation warnings: none
@@ -464,7 +464,7 @@ Browser interface for creating a local DID, preparing signed Technocore records,
 | [Recognized license](https://github.com/UfukNode/technocore-did-tool/blob/main/LICENSE) | present | 10% |
 | [Root README](https://github.com/UfukNode/technocore-did-tool/blob/main/README.md) | present | 10% |
 | [Test evidence](https://github.com/UfukNode/technocore-did-tool/blob/main/test/technocore.test.js) | present | 10% |
-| [Latest automation passed](https://github.com/UfukNode/technocore-did-tool/actions/runs/51554745235) | present | 10% |
+| [Latest automation passed](https://github.com/UfukNode/technocore-did-tool/actions/runs/51755663642) | present | 10% |
 | Security policy | missing | 0% |
 | Version marker | missing | 0% |
 | [Technocore evidence path](https://github.com/UfukNode/technocore-did-tool/blob/main/test/technocore.test.js) | present | 10% |

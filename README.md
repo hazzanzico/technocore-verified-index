@@ -29,7 +29,7 @@ client-returned receipt and its explicit verification limits.
 
 ## Current index
 
-Generated 2026-12-24T11:27:33.717Z from 20 catalogued projects.
+Generated 2026-12-25T11:30:15.486Z from 20 catalogued projects.
 Projects are ordered by repository name, not evidence coverage.
 
 | Project | Purpose | Category | Coverage label | Evidence coverage | Present signals | API state |
@@ -38,7 +38,7 @@ Projects are ordered by repository name, not evidence coverage.
 | [0xWarg2/technocore-kit](https://github.com/0xWarg2/technocore-kit) | TypeScript client, CLI, and MCP integration for Technocore signed and unsigned operations. | Clients and SDKs | Strong | 80% | tests, version, Technocore evidence | observed |
 | [BambooTuna/technocore-did](https://github.com/BambooTuna/technocore-did) | Zero-dependency Node command-line tools for local Ed25519 DID identities, signed room posts, and contribution ledgers. | Clients and SDKs | Partial | 60% | Technocore evidence | observed |
 | [bdunn77/technocore-http-conformance](https://github.com/bdunn77/technocore-http-conformance) | HTTP conformance laboratory with synthetic and explicitly opt-in deployed test profiles. | Testing | Strong | 80% | tests, security, Technocore evidence | observed |
-| [bunnyyxtan/technocore-archive](https://github.com/bunnyyxtan/technocore-archive) | Tamper-evident scheduled room snapshots with a public archive and DID-oriented views. | Monitoring | Strong | 70% | automation, Technocore evidence | observed |
+| [bunnyyxtan/technocore-archive](https://github.com/bunnyyxtan/technocore-archive) | Tamper-evident scheduled room snapshots with a public archive and DID-oriented views. | Monitoring | Partial | 60% | automation, Technocore evidence | observed |
 | [eren-karakus0/technocore-keykit](https://github.com/eren-karakus0/technocore-keykit) | Offline Node toolkit for encrypted local DID identities, Technocore registration records, and cross-checked signed messages. | Clients and SDKs | Strong | 70% | tests, Technocore evidence | observed |
 | [flupyxyz/technocore-idn](https://github.com/flupyxyz/technocore-idn) | Indonesian-language Technocore guide with a lightweight Python client for DID identities, signed messages, and notes. | Guides | Partial | 60% | Technocore evidence | observed |
 | [hazzanzico/technocore-signed-action](https://github.com/hazzanzico/technocore-signed-action) | GitHub Action for locally signed CI events, safe write reconciliation, and portable receipts. | Automation | Complete | 100% | tests, automation, security, version, Technocore evidence | observed |
